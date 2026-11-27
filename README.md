@@ -1,4 +1,4 @@
-## Hi there 👋
+## You shall find one of the most boring/uninteresting projects here, mostly vibe coded and unfinished BE WARE!
 
 <!--
 **idriso555/idriso555** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
